@@ -4,6 +4,7 @@ One line a day from monad-sonar's hosted feeds; each date links to that day's re
 
 | Date | Mainnet peers | Testnet peers | Validators located | EU stake | Top-4 providers |
 |---|---|---|---|---|---|
+| [2026-11-30](reports/2026-11/2026-11-30.md) | 405 | 408 | 197 | 59.8% | 53.0% |
 | [2026-11-29](reports/2026-11/2026-11-29.md) | 400 | 378 | 197 | 59.9% | 53.1% |
 | [2026-11-28](reports/2026-11/2026-11-28.md) | 405 | 407 | 197 | 59.9% | 53.1% |
 | [2026-11-27](reports/2026-11/2026-11-27.md) | 392 | 382 | 196 | 59.7% | 52.6% |
@@ -17,4 +18,3 @@ One line a day from monad-sonar's hosted feeds; each date links to that day's re
 | [2026-11-19](reports/2026-11/2026-11-19.md) | 406 | 389 | 197 | 60.5% | 54.0% |
 | [2026-11-18](reports/2026-11/2026-11-18.md) | 396 | 397 | 194 | 60.6% | 54.4% |
 | [2026-11-17](reports/2026-11/2026-11-17.md) | 420 | 423 | 194 | 61.1% | 54.4% |
-| [2026-11-16](reports/2026-11/2026-11-16.md) | 401 | 394 | 194 | 61.1% | 54.4% |
