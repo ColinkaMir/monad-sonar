@@ -9,8 +9,8 @@ that runs a Monad node.
 > Status: **production, both networks.** Authenticated discovery + peer-lookup run continuously on
 > testnet and mainnet; the hosted feeds at
 > [prooflines.org/monad/sonar](https://prooflines.org/monad/sonar/) are built by exactly this code,
-> refreshed hourly, with a [daily network report](NETWORK.md). A ~100s pass discovers the live peer set
-> (~440 records on mainnet as of August 2026).
+> refreshed hourly. A 10-minute crawl finds about 190 to 195 peers on each network (December 2026).
+> [NETWORK.md](NETWORK.md) is the daily report archive, July to December 2026.
 
 ## Why
 

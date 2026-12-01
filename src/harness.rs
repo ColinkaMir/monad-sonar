@@ -327,7 +327,11 @@ pub async fn run_peers(
         tracing::info!(%ip, "monad-sonar: advertising this public IP (must match our source IP)");
     }
 
-    let persisted = std::env::temp_dir().join("monad-sonar-peers.toml");
+    // One file per process: the router rewrites it as discovery runs and we merge from it. A fixed
+    // name was shared by every crawl on the host, so a testnet and a mainnet crawl running at the
+    // same time read each other's peers and both feeds came out as the union of the two networks.
+    let persisted =
+        std::env::temp_dir().join(format!("monad-sonar-peers-{}.toml", std::process::id()));
     let _ = std::fs::remove_file(&persisted);
 
     // PeerLookup targets = the active validator set; discovery also needs the current epoch (round
@@ -411,6 +415,7 @@ pub async fn run_peers(
         }
     }
     merge(&mut seen); // final sweep
+    let _ = std::fs::remove_file(&persisted);
 
     let records: Vec<serde_json::Value> = seen.into_values().collect();
     let json = serde_json::to_string_pretty(&records)?;
